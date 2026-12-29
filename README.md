@@ -24,12 +24,29 @@ AeroBook is a production-styled airline booking platform powered by **10 pure Da
 
 ## Screenshots
 
-> Start the app locally (`http://localhost:3000`) to preview these screens:
->
-> - **Hero & Floating Search:** Full-bleed sky hero with glassmorphic search bar, 14-day fare calendar, filters, and HD photography for all 33 global destinations.
-> - **Interactive Flight Cabin:** Aircraft banner (`Airbus A320`, `Boeing 777`, `Private Jet`), 2D seat grid with hover/focus tooltips, 5-minute countdown ring, Sliding Window adjacent finder, and live `Uint32Array` hex bitmask panel.
-> - **Animated Dijkstra Route Map:** World projection SVG map with animated flight arcs and live server LRU Cache inspector.
-> - **E-Ticket Boarding Pass & Admin Console:** Printable boarding pass with QR code and full flight/booking management tables.
+### 1. Pick your seats
+
+Open **Flight Cabin**, choose an aircraft and click seats to hold them for 5 minutes.
+
+![Pick your seats](docs/01-cabin.png)
+
+### 2. Review bookings
+
+Book the held seats, then view or cancel them in **History**.
+
+![Review bookings](docs/02-history.png)
+
+### 3. Explore routes
+
+Find the cheapest or fastest path between two cities with Dijkstra.
+
+![Explore routes](docs/03-routes.png)
+
+### 4. Check DSA metrics
+
+See cache, graph, Trie and seat engine numbers in **Dashboard**.
+
+![Check DSA metrics](docs/04-dashboard.png)
 
 ---
 
